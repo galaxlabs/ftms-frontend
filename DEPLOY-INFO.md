@@ -24,8 +24,8 @@
   ہر deployment کے ساتھ `githubCommitSha` اور commit message دکھائی دیتا ہے۔
 
 ## 3. Backend سے رابطہ
-- Backend: `https://ftms.galaxylabs.online` (Frappe، dev site)
-- `vercel.json` کا rewrite: `/api/*` → `https://ftms.galaxylabs.online/api/*`
+- Backend: `https://ftmsb.celtcoksa.com` (Frappe، dev site)
+- `vercel.json` کا rewrite: `/api/*` → `https://ftmsb.celtcoksa.com/api/*`
 - اس لیے frontend میں API calls `/api/method/...` پر جاتی ہیں، اور کوکیز same-origin کی طرح کام کرتی ہیں۔
 - Environment variable `VITE_FTMS_BACKEND_URL` خالی ہے (ڈیفالٹ)، یعنی rewrite ہی استعمال ہوتا ہے۔
 
